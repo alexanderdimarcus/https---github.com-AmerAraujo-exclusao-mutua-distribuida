@@ -1,0 +1,14 @@
+# Arquivos gerados pelo Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Ambientes virtuais
+.venv/
+venv/
+
+# Saídas das execuções (são recriadas a cada demo)
+logs/
+dados/
+resultados/
+*.tmp
